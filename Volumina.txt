@@ -1,6 +1,6 @@
 product=Volumina
-version=1.1.1
-note=-test
-vst3=7a05046a60d11584baf2963c998a3aaf751fe66b612fa605a480306e4793d36b https://raw.githubusercontent.com/EHQOdev/ehqo-updates/main/packages/Volumina-1.1.1-vst3.zip
-app=79f7ff95f25a791004aa23a0a7a8364979b40172599534711223d919543b0740 https://raw.githubusercontent.com/EHQOdev/ehqo-updates/main/packages/Volumina-1.1.1-app.zip
-signature=20a1604f06aebbabc408d566b96ba049b5d7e63c21f96f67dd56e51c0877f956a38147a5d87efe01bde862ab084da4cdf324c670bde57ba4513c728dad347cb9
+version=1.1.2
+note=test
+windows=2e2835837a28fe27066e36950d2f80012c6395f03f3890e836f1b21224681c8f https://github.com/EHQOdev/ehqo-updates/releases/download/volumina-v1.1.2/Volumina-1.1.2-Windows.exe
+mac=0be94544d640871c87c9b087726631472ec0e6acfd3204ada45e35561f69b935 https://github.com/EHQOdev/ehqo-updates/releases/download/volumina-v1.1.2/Volumina-1.1.2-Mac.dmg
+signature=0c32dc16c083611d81737b81be5f6006e4e166b46cd774979ab5a00cd249f1f97d0b587cf1aa45a1d1c81f9cd7a2dfa4a05c61002506bfe303af07e34bf3f8fe
