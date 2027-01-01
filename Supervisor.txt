@@ -1,0 +1,6 @@
+product=Supervisor
+version=1.1.2
+note=Refinements and improvements Screen Size
+windows=9065d4ee7fef81d7c69ee36f785904ace9f9157eafd35a739f7dd279bb41eb05 https://github.com/EHQOdev/ehqo-updates/releases/download/supervisor-v1.1.2/Supervisor-1.1.2-Windows.exe
+mac=635e5f8abca443a8b7b8d0a5943b762bc40de1f88bbdafa66d189fa0d334eec4 https://github.com/EHQOdev/ehqo-updates/releases/download/supervisor-v1.1.2/Supervisor-1.1.2-Mac.dmg
+signature=c7c40be805531eaf1303b31d371a36454174fe0aa6241d5452b1806b1f97b11b5a6e61cc5ba571d9950d64a3f2dae8fe707c02dff67af6a3ed61f7432479f73b
